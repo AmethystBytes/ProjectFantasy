@@ -11,7 +11,7 @@ import shutil
 import urllib.request
 from datetime import datetime
 
-REPO_URL = "https://raw.githubusercontent.com/yourusername/ProjectFantasy/main"  # UPDATE THIS
+REPO_URL = "https://raw.githubusercontent.com/AmethystBytes/ProjectFantasy/main"
 FILES = ["game.py", "web.py", "index.html", "update.py"]
 TEAMS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "teams.json")
 BACKUP_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "backups")
